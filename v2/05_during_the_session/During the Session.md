@@ -48,7 +48,7 @@ Quiet participants are almost guaranteed in every group. This could be due to th
 
 - Have casual conversations
 
-      While working, don't be afraid to have casual conversations with participants. Talk about your liked and dislikes, what you ate for breakast, or a show you've seen recently. This allows everyone to feel closer and more comfortable with one another. feelings of comrodery and likeness further encourages participants to open up. 
+&#x20;     While working, don't be afraid to have casual conversations with participants. Talk about your liked and dislikes, what you ate for breakast, or a show you've seen recently. This allows everyone to feel closer and more comfortable with one another. feelings of comrodery and likeness further encourages participants to open up. 
 
 
 
